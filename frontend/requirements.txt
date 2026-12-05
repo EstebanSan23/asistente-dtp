@@ -1,0 +1,4 @@
+# Frontend (Streamlit Community Cloud): solo consume la API, no carga modelos
+streamlit>=1.40
+requests>=2.31
+pillow>=10.1

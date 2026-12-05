@@ -1,0 +1,12 @@
+# Backend (Colab / servidor): entrenamiento + API Flask
+# Entrena y sirve en el MISMO entorno: joblib/keras requieren las mismas versiones al guardar y cargar.
+flask>=3.0
+tensorflow>=2.15
+scikit-learn>=1.3
+nltk>=3.8
+pillow>=10.1
+requests>=2.31
+joblib>=1.3
+numpy>=1.26
+pandas>=2.0
+streamlit>=1.40

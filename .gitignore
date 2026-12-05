@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+dataset_dtp/
+modelos/
+*.log
+api.out
+tunel.out
+cloudflared
+resultados_pruebas.*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
